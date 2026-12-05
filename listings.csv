@@ -1,10 +1,10 @@
-title,city,house_age,area_income_k,rooms,bedrooms,people,asking_price,photo,roof,palm
-Hillside Craftsman,Oakland,45,52,6.0,1.05,2.6,265000,listing1.jpg,gable,no
-Sunset District Flat,San Francisco,50,58,4.8,1.05,2.4,299000,listing2.jpg,flat,no
-Mission Hills Ranch,San Diego,30,48,5.6,1.08,2.9,239000,listing3.jpg,low,yes
-Midtown Two-Story,Sacramento,20,42,6.2,1.10,2.8,109000,listing4.jpg,gable,no
-Desert Modern,Palm Springs,15,38,5.9,1.15,2.2,159000,listing5.jpg,flat,yes
-Ocean Park Cottage,Santa Monica,40,68,4.9,1.05,2.3,389000,listing6.jpg,gable,yes
-Garden Bungalow,San Jose,30,60,5.5,1.1,3,310000,,gable,no
-Suburban Apartment,San Francisco,49,48,2.8,2.05,1.1,300000,,flat,no
-Flat,Fresno,93,67,3,2,3,103000,,flat,no
+title,city,house_age,area_income_k,rooms,bedrooms,people,asking_price,photo,roof,palm,ins_home_yr,ins_flood_yr,ins_quake_yr,ins_total_yr,flood_risk,quake_risk,wildfire_risk,heat_days_100f
+Hillside Craftsman,Oakland,45,52,6.0,1.05,2.6,265000,listing1.jpg,gable,no,2000,1000,1070,4070,High,Very High,Very High zone within 8 km,0
+Sunset District Flat,San Francisco,50,58,4.8,1.05,2.4,299000,listing2.jpg,flat,no,1670,1000,1180,3850,High,Very High,No mapped zone nearby,0
+Mission Hills Ranch,San Diego,30,48,5.6,1.08,2.9,239000,listing3.jpg,low,yes,1250,700,630,2580,Moderate,High,No mapped zone nearby,0
+Midtown Two-Story,Sacramento,20,42,6.2,1.10,2.8,109000,listing4.jpg,gable,no,860,700,500,2060,Moderate,Very High,Very Low,25
+Desert Modern,Palm Springs,15,38,5.9,1.15,2.2,159000,listing5.jpg,flat,yes,1250,1400,590,3240,Very High,Very High,Very High zone within 8 km,89
+Ocean Park Cottage,Santa Monica,40,68,4.9,1.05,2.3,389000,listing6.jpg,gable,yes,2540,700,930,4170,Moderate,High,Very High zone within 8 km,0
+Garden Bungalow,San Jose,30,60,5.5,1.1,3,310000,,gable,no,1500,1400,1010,3910,Very High,Very High,No mapped zone nearby,0
+Suburban Apartment,San Francisco,49,48,2.8,2.05,1.1,300000,,flat,no,1660,1000,1180,3840,High,Very High,No mapped zone nearby,0
+Flat,Fresno,93,67,3,2,3,103000,,flat,no,1170,1000,460,2630,High,High,No mapped zone nearby,58
